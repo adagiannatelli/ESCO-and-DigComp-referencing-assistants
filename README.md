@@ -1,6 +1,6 @@
-- # [ESCO referencing assistant - English version](./ESCO prompt Sept 2026_EN.txt)
+- **[ESCO referencing assistant - English version](./ESCO prompt Sept 2026_EN.txt)**
 - [ESCO referencing assistant - Italian version / Assistente per la referenziazione dei RAA di un corso a ESCO - versione in Italiano](./ESCO prompt Sept 2026_IT.txt)
-- # [Working paper on the ESCO referencing assistant (PDF)](./ESCO referencing assistant.pdf)
+- **[Working paper on the ESCO referencing assistant (PDF)](./ESCO referencing assistant.pdf)**
 - [DigComp 3.0 referencing assistant - English version](./DigComp_prompt_sept_2026_EN.txt)
 - [DigComp 3.0 referencing assistant - Italian version](./DigComp_prompt_sept_2026_IT.txt)
 
